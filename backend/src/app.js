@@ -23,7 +23,7 @@ app.use("/api/v1/users", userRoutes);
 
 const start = async () => {
     app.set("mongo_user")
-    const connectionDb = await mongoose.connect("mongodb+srv://imdigitalashish:imdigitalashish@cluster0.cujabk4.mongodb.net/")
+    const connectionDb = await mongoose.connect("mongodb://Hello:Hello123@ac-albhiqy-shard-00-00.eg8pfsr.mongodb.net:27017,ac-albhiqy-shard-00-01.eg8pfsr.mongodb.net:27017,ac-albhiqy-shard-00-02.eg8pfsr.mongodb.net:27017/?ssl=true&replicaSet=atlas-4ljho5-shard-0&authSource=admin&appName=VideoConnect")
 
     console.log(`MONGO Connected DB HOst: ${connectionDb.connection.host}`)
     server.listen(app.get("port"), () => {
